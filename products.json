@@ -1,5 +1,5 @@
 [
-  { "name": "Rice (5kg)", "price": 12000, "stock": true },
-  { "name": "Sugar (1kg)", "price": 2500, "stock": true },
-  { "name": "Oil (2L)", "price": 8000, "stock": true }
+  { "name": "Rice (1kg)", "price": 3500, "stock": true },
+  { "name": "Sugar (1kg)", "price": 3000, "stock": true },
+  { "name": "Oil (1L)", "price": 8000, "stock": true }
 ]
